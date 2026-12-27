@@ -1,0 +1,22 @@
+# Casper Hydrovac
+
+> Casper Hydrovac is an independent referral site run by CCE Partners LLC, an Illinois company. It is not a hydrovac company, does not own hydrovac trucks, and is not affiliated with any hydrovac company. No hydrovac company is signed up yet.
+
+Casper Hydrovac collects quote requests for commercial hydrovac excavation in Casper, WY and Central Wyoming. CCE Partners LLC reads each request. If it finds a hydrovac company that may fit the job, it asks the requester before sharing their details, and shares them only if the requester agrees. If none is found, no hydrovac company gets the requester's details. CCE Partners LLC reviews each request and replies within 1 business day.
+
+Service area: Casper, WY and Central Wyoming.
+
+## Pages
+
+- [Commercial Hydrovac Excavation in Casper, WY](https://casperhydrovac.com/): Request a commercial hydrovac excavation quote in Casper, WY. Send dig type, depth, 811 ticket status, hose run distance, frost conditions, and slurry plan.
+- [Utility Daylighting and Potholing in Casper, WY](https://casperhydrovac.com/utility-daylighting-potholing-casper-wy.html): Request a quote for utility daylighting and potholing in Casper, WY. Gather hole count, depth, One-Call of Wyoming 811 ticket status, and hose run distance.
+- [Commercial Slot Trenching by Hydrovac in Casper, WY](https://casperhydrovac.com/slot-trenching-hydrovac-casper-wy.html): Request a quote for hydrovac slot trenching in Casper, WY. Plan trench length, width, depth, 811 locates, OSHA shoring needs, and slurry haul-off.
+- [Cold-Weather Hydrovac Excavation in Casper, WY](https://casperhydrovac.com/cold-weather-hydrovac-excavation-casper-wy.html): Request a quote for cold-weather hydrovac excavation in Casper, WY. Plan boiler-heated water, frost depth, and winter access for frozen Central Wyoming ground.
+- [Hydrovac Slurry Disposal and Site Access in Casper, WY](https://casperhydrovac.com/hydrovac-slurry-disposal-site-access-casper-wy.html): Plan hydrovac truck access, vacuum hose runs, water refills, and slurry disposal for commercial excavation projects in Casper, WY.
+- [For hydrovac companies in Casper, WY: Referral Inquiry](https://casperhydrovac.com/for-hydrovac-companies.html): Partner inquiry for hydrovac companies serving Casper, WY and Central Wyoming. Independent referral site run by CCE Partners LLC. Requests would go to one company only if written terms are agreed.
+- [Privacy Policy](https://casperhydrovac.com/privacy.html): Privacy policy for Casper Hydrovac, an independent referral site run by CCE Partners LLC. Explains form handling, FormSubmit delivery, retention, and deletion requests.
+
+## Contact
+
+- Email: contact@casperhydrovac.com
+- Sitemap: https://casperhydrovac.com/sitemap.xml
